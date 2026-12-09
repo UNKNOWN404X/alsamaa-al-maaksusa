@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>شقلبها</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="card accent">
+    <img class="logo" src="icons/logo.png" alt="unknown x elias vair">
+    <div class="head-text">
+      <h1>شقلبها</h1>
+      <div class="sub">KEYBOARD&nbsp;&nbsp;FLIPPER</div>
+      <div class="sig"><span class="dim">unknown</span><span class="x">x</span><span>elias vair</span></div>
+    </div>
+    <span class="ver">v1.2</span>
+  </header>
+
+  <section class="card">
+    <div class="row-head">
+      <div class="badge">⌨</div>
+      <div>
+        <h2>اختصار التبديل</h2>
+        <p>حدّد النص الغلط في أي صفحة واضغط الاختصار</p>
+      </div>
+    </div>
+    <div class="keys-row">
+      <div id="chips" class="chips" dir="ltr"></div>
+      <div class="btns">
+        <button id="change" class="btn primary">غيّر الاختصار</button>
+        <button id="reset" class="btn">الافتراضي</button>
+      </div>
+    </div>
+    <div id="hotkey-msg" class="msg"></div>
+    <button id="browser-shortcuts" class="link">اختصار على مستوى المتصفح كله (حتى لو الصفحة مش في الفوكس)</button>
+  </section>
+
+  <section class="card accent">
+    <div class="row-head">
+      <div class="badge">⇄</div>
+      <div>
+        <h2>المحوّل اليدوي</h2>
+        <p id="dir" dir="ltr">EN → عربي</p>
+      </div>
+    </div>
+    <label for="in">النص اللي اتكتب غلط</label>
+    <textarea id="in" placeholder="مثال: sghl  أو  اثممخ" autofocus></textarea>
+    <div class="row">
+      <button id="copy" class="btn primary">شقلبها وانسخ</button>
+      <button id="clear" class="btn">مسح</button>
+    </div>
+    <label for="out">النتيجة</label>
+    <textarea id="out" readonly placeholder="النتيجة هتظهر هنا"></textarea>
+  </section>
+
+  <footer>U N K N O W N &nbsp; X &nbsp; E L I A S &nbsp; V A I R &nbsp;•&nbsp; D A R K &nbsp; E N T I T Y</footer>
+
+  <script src="converter.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

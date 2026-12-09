@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "شقلبها - Keyboard Flipper",
+  "version": "1.2.0",
+  "description": "حدد النص اللي اتكتب بلغة كيبورد غلط وشقلبه عربي ⇄ English. اختصارك أنت اللي بتحدده. unknown x elias vair",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "شقلبها",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["contextMenus", "activeTab", "scripting", "storage"],
+  "commands": {
+    "flip-selection": {
+      "description": "شقلب النص المحدد عربي ⇄ English (اختصار على مستوى المتصفح كله)"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["converter.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}
